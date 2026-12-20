@@ -1,0 +1,14 @@
+{
+  "name": "automations-google-analytics-skills",
+  "description": "Google Analytics Skills – Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "google-analytics-skills",
+      "source": "./",
+      "description": "12 GA4 skills for traffic and attribution, key events, funnels, ecommerce, tagging audits, report QA, Data API, and BigQuery reconciliation."
+    }
+  ]
+}

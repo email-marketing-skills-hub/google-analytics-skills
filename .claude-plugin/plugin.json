@@ -1,0 +1,26 @@
+{
+  "name": "google-analytics-skills",
+  "displayName": "Google Analytics Skills – Automations.app",
+  "version": "1.0.0",
+  "description": "12 GA4 skills for traffic and attribution, key events, funnels, ecommerce, tagging audits, report QA, Data API, and BigQuery reconciliation.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Google Analytics",
+    "GA4",
+    "analytics",
+    "key events",
+    "funnels",
+    "ecommerce",
+    "attribution",
+    "Data API",
+    "BigQuery",
+    "Claude skills"
+  ]
+}

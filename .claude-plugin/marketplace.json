@@ -8,7 +8,7 @@
     {
       "name": "google-analytics-skills",
       "source": "./",
-      "description": "Connect Google Analytics at https://automations.app/data-sources/google-analytics/ for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. 12 GA4 skills for traffic and attribution, key events, funnels, ecommerce, tagging audits, report QA, Data API, and BigQuery reconciliation."
+      "description": "Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading. Connect Google Analytics at https://automations.app/data-sources/google-analytics/ for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. 12 read-only GA4 skills: traffic, attribution, key events, funnels, ecommerce, tagging, report QA, Data API and BigQuery."
     }
   ]
 }

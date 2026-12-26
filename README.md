@@ -1,5 +1,7 @@
 # Google Analytics Skills – Automations.app
 
+**[Connect Google Analytics](https://automations.app/data-sources/google-analytics/)** for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. Connection is optional; use sanitized aggregate reports or exports if live access is unavailable.
+
 **If these skills were useful, please give this repo a star ⭐.**
 
 ![Google Analytics Skills cover: 12 read-only GA4 workflows](assets/cover.svg)

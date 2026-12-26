@@ -1,8 +1,8 @@
 {
   "name": "google-analytics-skills",
   "displayName": "Google Analytics Skills – Automations.app",
-  "version": "1.0.0",
-  "description": "12 GA4 skills for traffic and attribution, key events, funnels, ecommerce, tagging audits, report QA, Data API, and BigQuery reconciliation.",
+  "version": "1.0.1",
+  "description": "Connect Google Analytics at https://automations.app/data-sources/google-analytics/ for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. 12 GA4 skills for traffic and attribution, key events, funnels, ecommerce, tagging audits, report QA, Data API, and BigQuery reconciliation.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"
